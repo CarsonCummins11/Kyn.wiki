@@ -9,7 +9,7 @@ The user inputs all data they wish to include in a pedigree through a GUI create
 Kyn was created in three weeks for the 2017 Northwest Advanced Programming Workshop (NWAPW).
 
 **Week 1:**
-* Basic GUI that allows user to to create new family members and connect them by either marriage or parent/child relationships
+* Built basic GUI that allows user to to create new family members and connect them by either marriage or parent/child relationships
 * Database of diseases started where a key used instead of listing information (ex: 0 = recessive autosomal)
 * User able to Search database by full disease name only, but allows small spelling mistake
 * C++ Algorithm worked on
