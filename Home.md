@@ -1,4 +1,4 @@
-<a href="https://ibb.co/fTfGVQ"><img src="https://preview.ibb.co/mObZH5/Kyn_logo.png" alt="Kyn_logo" border="0"></a><br />
+<a href="https://ibb.co/g5eoc5"><img src="https://preview.ibb.co/eX3EH5/Kyn_logo_1.png" alt="Kyn_logo_1" border="0"></a><br />
 ## What is Kyn?
 Kyn is a program that allows a user to create a family tree and input the known characteristics of each family member, which are then used to calculate the likelihood of an offspring possessing a certain genetic disease or trait. The user is able to search for a disease or trait from an established database, and the program will output whether the trait is dominant or recessive, as well as whether is it autosomal or chromosomal. A pedigree and its results can be saved and accessed at a later time.
 
