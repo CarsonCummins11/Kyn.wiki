@@ -12,9 +12,11 @@ Kyn was created in three weeks for the 2017 Northwest Advanced Programming Works
 * Built basic GUI that allows user to to create new family members and connect them by either marriage or parent/child relationships
 * Database of diseases started where a key used instead of listing information (ex: 0 = recessive autosomal)
 * User able to Search database by full disease name only, but allows small spelling mistake
-* C++ Algorithm worked on
+* Classes were set up and input was allowed in the algorithm
 
 **Week 2:**
+* Added new graphics to GUI
+* Continued to work on algorithm
 
 **Week 3:**
 
