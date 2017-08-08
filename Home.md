@@ -17,8 +17,8 @@ Kyn was created in three weeks for the 2017 Northwest Advanced Programming Works
 
 **Week 2:**
 * Added new graphics to GUI
-* Continued to work on algorithm
 * Allowed saving and loading of family trees
+* Continued to work on algorithm
 
 **Week 3:**
 * 5 or 9 data set input reader 
