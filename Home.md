@@ -6,7 +6,7 @@ Kyn is a program that allows a user to create a family tree and input the known 
 ### What Does it Do?
 The user inputs all data they wish to include in a pedigree through a GUI created with Java, and the data is written into a file. A C++ algorithm then analyzes the data and outputs a percentage to the user that represents the likelihood of the selected offspring displaying the trait or disease they chose. The algorithm tells the user whether the offspring will be affected and display symptoms, be a carrier, or be unaffected based on patterns calculated from the pedigree and information drawn from the disease database.
 
-### History of the Project
+### History of the Project:
 Kyn was created in three weeks for the 2017 Northwest Advanced Programming Workshop (NWAPW).
 
 **Week 1:**
