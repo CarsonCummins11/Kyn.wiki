@@ -1,4 +1,4 @@
-**Components**
+### Components
 
 Member
 * These represent members of the family tree
@@ -25,7 +25,7 @@ Generation
 * Kyn is special in the fact that generations do not have to be aligned along a row
 * The only requirement for vertical positioning in Kyn is that children are lower than their parents
 
-**Controls**
+### Controls
 
 Left mouse button:
 * Click on all menu buttons (including pop-up menus)
@@ -42,7 +42,7 @@ Scroll wheel
 * +Ctrl move all members horizontally
 * +Shift move all members vertically
 
-**Usage**
+### Usage
 
 Creation of trees
 * Children must be connected by a descendant link to both their parents
