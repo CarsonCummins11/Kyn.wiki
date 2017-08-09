@@ -1,4 +1,4 @@
-### Opening the Program
+## Opening the Program:
 
 <img src="https://image.ibb.co/fSZ2CF/Capture.png" alt="Capture" border="0" />
 
@@ -13,7 +13,7 @@ The grid layout allows for an organized family tree.
 An easy to navigate action menu allows the user to quickly create and interact with a family tree. 
 
 
-### Adding and Altering Family Members
+## Adding and Altering Family Members:
 
 <img src="https://image.ibb.co/hw9GNF/person.png" alt="person" border="0" />
 
@@ -32,7 +32,7 @@ A family tree can simply be parents and a child
 Or it can include many generations and different sides of a family.
 
 
-### Analyzing for a Selected Trait
+## Analyzing for a Selected Trait:
 
 <img src="https://image.ibb.co/fjTRNF/seleted_parents.png" alt="seleted parents" border="0" />
 
@@ -47,9 +47,7 @@ The user is able to search from a database of over 150 genetic traits and diseas
 The program can analyze data for a smaller tree or one that includes multiple generations and sides of a family.
 
 <img src="https://image.ibb.co/mUBKba/eh.png" alt="eh" border="0" />
-
 <img src="https://image.ibb.co/iThxUv/yep.png" alt="yep" border="0" />
-
 <img src="https://image.ibb.co/eDJXwa/nope.png" alt="nope" border="0" />
 
 Kyn will output the likelihood of a family member expressing a disease, being a carrier, or being unaffected.
