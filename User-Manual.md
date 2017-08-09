@@ -59,8 +59,8 @@ Adding
 Calculate 
 * The calculate menu has two options, one for multiple branches, one for single branch
 * Single branch should have only two family members in the oldest generation, multiple should have any even number over two
-*It will then output the result of these calculations in a message box to the user
+* It will then output the result of these calculations in a message box to the user
 
 Search Bar
-*Search through a large category of genetic traits and diseases for information on how they are passed down
+* Search through a large category of genetic traits and diseases for information on how they are passed down
 
