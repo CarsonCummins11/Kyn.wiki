@@ -1,5 +1,3 @@
-Kyn User Manual
-
 **Components**
 
 Member
