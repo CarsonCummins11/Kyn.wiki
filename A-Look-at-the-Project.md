@@ -25,11 +25,11 @@ Connections between family members can be created by clicking on both of them wi
 
 <img src="https://image.ibb.co/nEEY2F/family.png" alt="family" border="0" />
 
-A family tree can simply be parents and a child
+A family tree can simply be parents and a child,
 
 <img src="https://image.ibb.co/hx90hF/big_boy_family.png" alt="big boy family" border="0" />
 
-Or it can include many generations and different sides of a family.
+or it can include many generations and different sides of a family.
 
 
 ## Analyzing for a Selected Trait:
