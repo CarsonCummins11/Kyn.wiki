@@ -27,7 +27,7 @@
 
 **A family tree can simply be parents and a child,**
 
-<img src="https://image.ibb.co/hx90hF/big_boy_family.png" alt="big boy family" border="0" />
+<img src="https://image.ibb.co/iRD34v/big_boy_family.png" alt="big boy family" border="0" />
 
 **or it can include many generations and different sides of a family.**
 
