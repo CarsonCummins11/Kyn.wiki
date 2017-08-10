@@ -1,5 +1,8 @@
 ## Components
 
+<img src="https://image.ibb.co/cw61ra/xx.png" alt="xx" border="0" />
+<img src="https://image.ibb.co/iGV5HF/xy.png" alt="xy" border="0" />
+
 **Member**
 * Represents members of the family tree
 * XX = female
@@ -10,6 +13,8 @@
 **Links**
 * Represents links between members
 * Will always be black lines
+
+<img src="https://image.ibb.co/isjRPv/blue_link.png" alt="blue_link" border="0">
 
 **Link Dots**
 * Represents the relationship between two members
@@ -49,18 +54,26 @@
 * Parents must be connected by a married link
 * Children must be lower on the tree than their parents
 
-**Saving**
-* Choosing the save option (File>Save) will create a “.tree” file within the specified directory
-* It will not save gender or horizontal positioning due to the limitations of the .tree file type
-
 **Adding**
 * Choosing the add member option (Edit>Add Member) will add a new male non-carrier member to the tree in the upper left hand corner. The characteristics of the member can be changed after it is placed on the tree
+
+<img src="https://image.ibb.co/gen7Wa/Screenshot_23.png" alt="Screenshot 23" border="0" />
+
+
+**Search Bar**
+* Search through a large category of genetic traits and diseases for information on how they are passed down
 
 **Calculate**
 * The calculate menu has two options, one for multiple branches, one for a single branch
 * Single branch should have only two family members in the oldest generation, multiple should have any even number over two
 * It will then output the result of these calculations in a message box to the user
 
-**Search Bar**
-* Search through a large category of genetic traits and diseases for information on how they are passed down
+<img src="https://image.ibb.co/gfwfhF/Screenshot_21.png" alt="Screenshot 21" border="0" />
+
+
+**Saving**
+* Choosing the save option (File>Save) will create a “.tree” file within the specified directory
+* It will not save gender or horizontal positioning due to the limitations of the .tree file type
+
+<img src="https://image.ibb.co/cHnkHF/Screenshot_24.png" alt="Screenshot 24" border="0" />
 
