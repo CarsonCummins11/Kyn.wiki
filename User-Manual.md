@@ -19,10 +19,10 @@
 **Link Dots**
 * Represents the relationship between two members
 * Red = descendant
-* Blue = Married
+* Blue = married
 
 **Tree**
-* Represents the entire family based on one trait
+* Represents the entire family based on one user-selected trait
 * The Kyn GUI is based entirely on the ability to build trees
 
 **Generation**
@@ -37,7 +37,7 @@
 * Click on a family member once to drag, once to drop
 
 **Right mouse button**
-* Open up pop-up menus by clicking on members and link dots
+* Open up pop-up option menus by clicking on members and link dots
 
 **Middle mouse button or alt+Left Click**
 * Create a link between two members
@@ -61,11 +61,11 @@
 
 
 **Search Bar**
-* Search through a large category of genetic traits and diseases for information on how they are passed down
+* Search through a large database of genetic traits and diseases for information on how they are passed down
 
 **Calculate**
 * The calculate menu has two options, one for multiple branches, one for a single branch
-* Single branch should have only two family members in the oldest generation, multiple should have any even number over two
+* Single branch should have only two family members in the oldest generation, multiple can have any even number over two
 * It will then output the result of these calculations in a message box to the user
 
 <img src="https://image.ibb.co/gfwfhF/Screenshot_21.png" alt="Screenshot 21" border="0" />
