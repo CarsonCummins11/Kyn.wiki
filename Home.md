@@ -25,4 +25,4 @@ Kyn was created in three weeks for the 2017 Northwest Advanced Programming Works
 * Insertion sort array members by age on C++ side
 * Replaced side menu with menu bar across the top
 * Database searching became more intelligent, capable of correcting user
-
+* Multiple branch analysis
