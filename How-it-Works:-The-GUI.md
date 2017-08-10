@@ -1,5 +1,5 @@
 ## GUI
-This was built primarily with the Java swing library. However, some components, such as menus brought up by right clicking, were generated in-house.  
+The GUI was built primarily with the Java swing library. However, some components, such as the selection menus brought up by right clicking, were generated in-house.  
 
 #### File I/O
 In order to communicate between the C++ and Java portions of the program, a simple file writer was built to pass data via a .txt file. This blossomed into a Java-based file reader to compliment the C++ based reader, which then allowed users to save and load the trees that they had built. The file reader became the .tree file type. 
