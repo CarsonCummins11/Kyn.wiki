@@ -1,18 +1,18 @@
 ## Components
 
 **Member**
-* Represent members of the family tree
+* Represents members of the family tree
 * XX = female
 * XY = male
 * Grey = unaffected
 * Green = affected
 
 **Links**
-* Represent links between members
+* Represents links between members
 * Will always be black lines
 
 **Link Dots**
-* Represent the relationship between two members
+* Represents the relationship between two members
 * Red = descendant
 * Blue = Married
 
