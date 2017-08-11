@@ -1,6 +1,6 @@
 ## Opening the Program:
 
-<img src="https://image.ibb.co/fSZ2CF/Capture.png" alt="Capture" border="0" />
+<img src="https://image.ibb.co/eBZxWa/select.png" alt="select" border="0">
 
 **A user is able to create a new tree or load one that they had previously created/worked on.**
 
