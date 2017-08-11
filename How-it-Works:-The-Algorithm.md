@@ -2,7 +2,7 @@
 
 #### Single Branch Analysis
 
-The single branch analysis algorithm has three sections. The first is finding the common point.  
+The single branch analysis starts with the affected person and moves its way toward the mystery person. It calculates the probabilities of genotypes for each person as it moves through the tree until it reaches the mystery person.  
 
 #### Multiple Branch Analysis
 
